@@ -1,0 +1,34 @@
+.code-toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #333;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  transition: opacity 0.4s, transform 0.3s;
+  transform: translateY(30px);
+  z-index: 999999;
+  font-size: 14px;
+}
+
+.code-toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.code-toast.info {
+  background: #007bff;
+}
+.code-toast.warning {
+  background: #ff9800;
+}
+.code-toast.error {
+  background: #f44336;
+}
+.code-toast a {
+  color: #fff;
+  text-decoration: underline;
+}
